@@ -6,6 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "preview": "node scripts/preview.mjs",
+    "optimize:hero": "node scripts/optimize-hero.mjs",
     "lint": "tsc --noEmit"
   },
   "dependencies": {

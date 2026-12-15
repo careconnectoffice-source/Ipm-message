@@ -1,114 +1,55 @@
 "use client";
 
-import { useRef } from "react";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useLanguage } from "./LanguageProvider";
-import { splitLines } from "@/lib/splitLines";
-import { useIsoLayoutEffect } from "@/lib/useIsoLayoutEffect";
-import { EASE, prefersReducedMotion } from "@/lib/motion";
-
-gsap.registerPlugin(ScrollTrigger);
+import Reveal from "./Reveal";
+import Marked from "./Marked";
+import KeyMessage from "./KeyMessage";
+import Illustration from "./Illustration";
+import { PencilDivider } from "./Doodles";
 
 const pad = (n: number) => String(n).padStart(2, "0");
 
+/**
+ * Open, editorial article on white: each section pairs a hand-drawn
+ * illustration with its title and text, alternating sides on desktop.
+ * Re-keyed by language so every reveal is rebuilt.
+ */
 export default function Article() {
   const { lang, content: c } = useLanguage();
-  const root = useRef<HTMLElement>(null);
-  const titleRef = useRef<HTMLSpanElement>(null);
-  const prevLang = useRef(lang);
-
-  // Runs on mount and whenever the language changes (the article is re-keyed).
-  useIsoLayoutEffect(() => {
-    const main = document.getElementById("content");
-    const switched = prevLang.current !== lang;
-    prevLang.current = lang;
-    if (prefersReducedMotion() || !root.current) return;
-    // Soft fade when the language changes (never blocks the switch itself).
-    if (main && switched) gsap.fromTo(main, { opacity: 0 }, { opacity: 1, duration: 0.3, ease: EASE, overwrite: true });
-
-    let cancelled = false;
-    const ctx = gsap.context(() => {
-      // Hide everything that will reveal on scroll (before first paint).
-      gsap.set(".reveal", { opacity: 0, y: 16 });
-      ScrollTrigger.batch(".reveal", {
-        start: "top 92%",
-        once: true,
-        onEnter: (batch) =>
-          gsap.to(batch, { opacity: 1, y: 0, duration: 0.7, ease: EASE, stagger: 0.1, overwrite: true }),
-      });
-
-      // Title: hidden until fonts are ready so line breaks are measured correctly.
-      const title = titleRef.current;
-      if (title) {
-        gsap.set(title, { opacity: 0 });
-        document.fonts.ready.then(() => {
-          if (cancelled) return;
-          ctx.add(() => {
-            const lines = splitLines(title, c.title);
-            gsap.set(title, { opacity: 1 });
-            gsap.fromTo(
-              lines,
-              { opacity: 0, y: 24 },
-              {
-                opacity: 1, y: 0, duration: 0.8, ease: EASE, stagger: 0.12,
-                // Restore plain text so it reflows naturally on resize.
-                onComplete: () => { title.textContent = c.title; },
-              }
-            );
-            ScrollTrigger.refresh();
-          });
-        });
-      }
-    }, root);
-
-    return () => { cancelled = true; ctx.revert(); };
-  }, [lang]);
 
   return (
-    <article ref={root} key={lang} lang={c.htmlLang} className="article">
-      <h1 className="title">
-        <span ref={titleRef}>{c.title}</span>
-      </h1>
-
-      <div className="space-y-6">
-        {c.intro.map((t, i) => <p key={i} className="reveal">{t}</p>)}
-        <p className="reveal font-medium">{c.question}</p>
-      </div>
-
-      <ol className="mt-14 space-y-12">
-        {c.points.map((p, i) => (
-          <li key={i} className="reveal">
-            <span className="num" aria-label={`${c.ui.numberLabel} ${i + 1}`}>{pad(i + 1)}</span>
-            {p.heading && <h2 className="subhead">{p.heading}</h2>}
-            {p.body && <div className="space-y-4">{p.body.map((t, j) => <p key={j}>{t}</p>)}</div>}
-            {p.bullets && (
-              <ul className="bullets">
-                {p.bullets.map((b, j) => (
-                  <li key={j}><strong className="font-semibold">{b.label}:</strong> {b.text}</li>
-                ))}
-              </ul>
-            )}
-          </li>
-        ))}
-      </ol>
-
-      <section className="reveal mt-16 border-t border-line pt-10" aria-labelledby="contact-h">
-        <h2 id="contact-h" className="subhead">{c.contact.heading}</h2>
-        <ul className="bullets">
-          {c.contact.items.map((it, i) => (
-            <li key={i}>
-              <strong className="font-semibold">{it.label}:</strong>{" "}
-              {it.values.map((v, j) => (
-                <span key={j}>
-                  {j > 0 && ", "}
-                  {v.href ? <a href={v.href} {...(v.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}>{v.text}</a> : v.text}
-                </span>
-              ))}
-            </li>
-          ))}
-        </ul>
+    <article key={lang} lang={c.htmlLang} className="article mx-auto w-full max-w-[1080px] px-5">
+      {/* intro */}
+      <section className="story">
+        <div className="story-art"><Illustration name="home" /></div>
+        <div className="story-text">
+          {c.intro.map((t, i) => <Reveal as="p" key={i} className="lead">{t}</Reveal>)}
+        </div>
       </section>
+
+      <KeyMessage text={c.question} highlight={c.questionHighlight} />
+
+      {c.sections.map((s, i) => (
+        <div key={i}>
+          {i > 0 && <PencilDivider className="my-[clamp(3.5rem,3rem+4vw,7rem)]" />}
+          <section className={`story ${i % 2 === 0 ? "story--flip" : ""}`} aria-labelledby={`s-${i}`}>
+            <div className="story-art"><Illustration name={s.illustration} /></div>
+            <div className="story-text">
+              <Reveal as="span" className="story-num" aria-label={`${c.ui.numberLabel} ${i + 1}`}>{pad(i + 1)}</Reveal>
+              <Reveal as="h2" id={`s-${i}`} className="story-title">
+                <Marked text={s.heading} phrase={s.highlight} variant={i % 2 === 0 ? "highlight" : "underline"} />
+              </Reveal>
+              {s.body?.map((t, j) => <Reveal as="p" key={j} className="story-p">{t}</Reveal>)}
+              {s.notes?.map((n, j) => (
+                <div key={j} className="note">
+                  <Reveal as="p" className="note-label">{n.label}</Reveal>
+                  <Reveal as="p" className="story-p">{n.text}</Reveal>
+                </div>
+              ))}
+            </div>
+          </section>
+        </div>
+      ))}
     </article>
   );
 }

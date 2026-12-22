@@ -1,11 +1,11 @@
 "use client";
 
 import { useRef } from "react";
-import Image from "next/image";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Reveal from "./Reveal";
-import { HeroDoodles, KickerHeart, ScrollCue } from "./Doodles";
+import { KickerHeart, ScrollCue } from "./Doodles";
+import IpmBuilding from "./illustrations/IpmBuilding";
 import Marked from "./Marked";
 import { useLanguage } from "./LanguageProvider";
 import { useIsoLayoutEffect } from "@/lib/useIsoLayoutEffect";
@@ -33,7 +33,8 @@ function Seed() {
   );
 }
 
-export default function Hero({ image }: { image: HeroImage | null }) {
+// `image` (the optional photo looked up in app/page.tsx) is no longer shown: the building is drawn.
+export default function Hero(_props: { image: HeroImage | null }) {
   const { lang, content: c } = useLanguage();
   const root = useRef<HTMLElement>(null);
 
@@ -44,13 +45,6 @@ export default function Hero({ image }: { image: HeroImage | null }) {
     const r = gsap.utils.random;
 
     const ctx = gsap.context(() => {
-      // Building: a slow, soft arrival (only when the image exists).
-      const building = root.current?.querySelector<HTMLElement>(".hero-building");
-      if (building) {
-        gsap.fromTo(building, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 2, ease: "power2.out", delay: 0.4 });
-        building.setAttribute("data-reveal-ready", "");
-      }
-
       // Grid: very slow parallax (~8% of its height) while the hero scrolls away.
       gsap.to(".hero-grid", {
         yPercent: 8,
@@ -104,29 +98,12 @@ export default function Hero({ image }: { image: HeroImage | null }) {
           <Marked text={c.title} phrase={c.titleHighlight} variant="underline" />
         </Reveal>
         <Reveal as="p" className="hero-subtitle" delay={0.25}>{c.hero.subtitle}</Reveal>
-        <ScrollCue />
       </div>
 
-      {/* z-10: the building, anchored to the bottom and melting into white, with doodles around it */}
-      <div className="relative z-10 mx-auto mt-auto w-full pt-10 md:w-[70%]">
-        {image ? (
-          <div className="hero-building">
-            <Image
-              src={image.src}
-              width={image.width}
-              height={image.height}
-              alt={c.hero.imageAlt}
-              preload
-              loading="eager"
-              fetchPriority="high"
-              sizes="(min-width: 768px) 70vw, 100vw"
-              className="block h-auto max-h-[62svh] w-full object-contain object-bottom"
-            />
-          </div>
-        ) : (
-          <div className="aspect-[1000/420]" aria-hidden="true" />
-        )}
-        <HeroDoodles />
+      {/* z-10: the hand-drawn building, then the "keep reading" arrow */}
+      <div className="relative z-10 mx-auto my-auto w-[90%] max-w-[720px] pb-6 pt-10 sm:pt-12">
+        <IpmBuilding label={c.hero.imageAlt} />
+        <ScrollCue />
       </div>
 
       {/* z-30: floating seeds, in front of the building but never blocking clicks */}

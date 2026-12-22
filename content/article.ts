@@ -71,57 +71,49 @@ const ml: ArticleContent = {
   title: "ഇതാ, താങ്കൾക്കായി IPM നൽകുന്ന സ്നേഹസന്ദേശം!",
   titleHighlight: "സ്നേഹസന്ദേശം",
   intro: [
-    "ഏതൊരു സമൂഹത്തിലും 10–15% ആളുകൾ മാത്രമാണ് അപ്രതീക്ഷിതമായി, പെട്ടന്ന് മരണപ്പെടുന്നത്. ബാക്കിയുള്ളവരിൽ മിക്കപേർക്കും ജീവിതത്തിന്റെ അവസാന ഘട്ടത്തിൽ ഗുരുതര രോഗങ്ങളോടും അവയുണ്ടാക്കുന്ന പ്രയാസങ്ങളോടും ഒപ്പം ജീവിക്കേണ്ടി വരും. അത്തരം സാഹചര്യങ്ങളിൽ രോഗിക്കും കുടുംബത്തിനും കരുതലും പിന്തുണയും ആവശ്യമാണ്.",
+    "ഗുരുതരമായ രോഗങ്ങളാൽ ബുദ്ധിമുട്ടുന്നവരുടെ വേദനകളും ദുരിതങ്ങളും ലഘൂകരിക്കാനും, സമാധാനപരവും അന്തസ്സുള്ളതുമായ മരണം ഉറപ്പാക്കാനും നടത്തുന്ന ശ്രമങ്ങളാണ് പാലിയേറ്റീവ് കെയർ.",
+    "പെട്ടെന്നുള്ള മരണം സംഭവിക്കുന്നത് 10–15% പേർക്ക് മാത്രം. ബഹുഭൂരിപക്ഷം പേരും ജീവിതത്തിന്റെ അവസാന ഘട്ടത്തിൽ ഗുരുതര രോഗങ്ങളോടും അവയുടെ പ്രയാസങ്ങളോടും കൂടിയാണ് ജീവിക്കുന്നത്.",
   ],
   question:
-    "നാളെ നമ്മുടെ വീട്ടിലും, നമ്മുടെ പ്രിയപ്പെട്ടവരിൽ ഒരാൾക്കെങ്കിലും പാലിയേറ്റീവ് കെയർ ആവശ്യമായി വരും. അങ്ങനെയൊരാളെ പരിചരിക്കാൻ നമുക്ക് അറിയാമോ?",
+    "നാളെ നമ്മുടെ വീട്ടിലും ഒരാൾക്ക് പാലിയേറ്റീവ് കെയർ ആവശ്യമായി വന്നേക്കാം. അങ്ങനെയൊരാളെ പരിചരിക്കാൻ നമുക്ക് അറിയാമോ?",
   questionHighlight: "പരിചരിക്കാൻ",
   sections: [
     {
       illustration: "care",
-      heading: "പരിചരണം ഒരു ജീവിത നൈപുണിയാണ് (life skill), ഐ പി എം താങ്കൾക്ക് അതിനുള്ള പരിശീലനം നൽകും",
-      highlight: "ജീവിത നൈപുണിയാണ്",
+      heading: "പരിചരണം എന്ന ജീവിത നൈപുണി(ലൈഫ് സ്കിൽ)!",
+      highlight: "പരിചരണം",
       body: [
-        "കുട്ടികളെ നോക്കുക, ഭക്ഷണം പാകം ചെയ്യുക തുടങ്ങി ഒരു കുടുംബം മുന്നോട്ടു പോവാൻ അവശ്യം വേണ്ട നിരവധി കഴിവുകളുണ്ട്. അതുപോലെതന്നെയാണ് കിടപ്പുരോഗിയെ പരിചരിക്കാനുള്ള കഴിവും. IPM-ൽ സംഘടിപ്പിക്കുന്ന പരിചരണ പരിശീലനങ്ങളിൽ വഴി പരിചരണത്തിനുള്ള പ്രാപ്തി നേടാം",
-        "ഒരു കാര്യം ഓർക്കുക: ഒരു മുഴുവൻ സമയ പരിചാരകനോ പരിചാരകയോ ആയി മാറിക്കഴിഞ്ഞാൽ പിന്നെ പരിശീലനത്തിനായി സമയം മാറ്റിവയ്ക്കാൻ ഉണ്ടാവണമെന്നില്ല. അതിനാൽ പരിചരണത്തെ കുറിച്ചുള്ള അറിവുകൾ എത്രയും നേരത്തെ നേടാൻ ആയാൽ അത്രയും നല്ലത്!",
-        "പരിശീലനത്തിനുശേഷം IPM-ന്റെ OP, IP, Home Care പ്രവർത്തനങ്ങളിൽ സന്നദ്ധപ്രവർത്തകരായി പങ്കുചേരാനും അവസരം ഉണ്ടാകും.",
+        "Learning to care",
+        "കിടപ്പിലായി പോയേക്കാവുന്ന പ്രിയപ്പെട്ടവരെ പരിചരിക്കാനുള്ള അറിവും കഴിവും നമുക്കെല്ലാവർക്കും ആവശ്യമാണ്. IPM-ന്റെ പരിശീലനത്തിലൂടെ പരിചരണം പഠിക്കാം, സന്നദ്ധപ്രവർത്തനത്തിന്റെ ഭാഗമാകാം.",
       ],
     },
     {
       illustration: "companion",
-      highlight: "നിൽക്കാനും",
-      heading: "പ്രിയപ്പെട്ടവരെ നഷ്ടപ്പെട്ടവർക്കൊപ്പം നിൽക്കാനും നമുക്ക് പഠിക്കാം",
+      heading: "മരണ ദുഃഖത്തിൽ കരുതലോടെ കൂടെ നിൽക്കാം!",
+      highlight: "നിൽക്കാം",
       body: [
-        "മരണം ഒരാളുടെ ജീവിതം അവസാനിപ്പിക്കുമ്പോൾ, അത് പ്രിയപ്പെട്ടവരുടെ ജീവിതത്തിൽ വലിയൊരു ശൂന്യത അവശേഷിപ്പിക്കുന്നു.",
-        "പ്രിയപ്പെട്ടവരെ നഷ്ടപ്പെട്ടവരോട് എങ്ങനെ സംസാരിക്കാം? അവരുടെ ദുഃഖത്തെ എങ്ങനെ മനസ്സിലാക്കാം? അവർക്ക് പ്രായോഗികവും വൈകാരികവുമായ പിന്തുണ എങ്ങനെ നൽകാം?",
-        "ഇതെല്ലാം പഠിക്കാനുള്ള അവസരങ്ങൾ IPM-ലുണ്ട്. Bereavement Companionship പരിശീലനങ്ങളിലൂടെയും മറ്റ് പ്രവർത്തനങ്ങളിലൂടെയും മരണ ദുഃഖം പേറുന്ന മനുഷ്യർക്കൊപ്പം നിൽക്കാനുള്ള കഴിവ് നമുക്ക് വളർത്തിയെടുക്കാം.",
-      ],
-    },
-    {
-      illustration: "cafe",
-      highlight: "സംസാരിക്കാം.",
-      heading: "മരണത്തെക്കുറിച്ച് സംസാരിക്കാം. ജീവിതത്തെ കൂടുതൽ മനസ്സിലാക്കാം.",
-      notes: [
-        {
-          label: "Death Café",
-          text: "മരണം, മരണത്തെ നേരിടൽ, ജീവിതത്തിന്റെ അർത്ഥം തുടങ്ങിയ വിഷയങ്ങൾ തുറന്ന മനസ്സോടെ സംസാരിക്കാനും ചർച്ച ചെയ്യാനുമുള്ള വേദി.",
-        },
+        "പ്രിയപ്പെട്ടവരുടെ വേർപാടിൽ ദുഃഖിക്കുന്നവർക്ക് വൈകാരികവും പ്രായോഗികവുമായ പിന്തുണ നൽകാൻ Bereavement Companionship Programme (BCP) വഴി പരിശീലനം നേടാം.",
       ],
     },
     {
       illustration: "tracks",
+      heading: "ദിവസം വെറും 3 രൂപ!",
       highlight: "3 രൂപ",
-      heading: "ഒരു ദിവസം വെറും 3 രൂപ മതി, ഒരാളുടെ വേദനക്ക് ശമനം കാണാൻ!!",
-      notes: [
-        {
-          label: "TRACKS WE LEAVE – നമ്മൾ അവശേഷിപ്പിക്കുന്ന കാൽപ്പാടുകൾ",
-          text: "ദിവസം വെറും മൂന്ന് രൂപ മാറ്റി വെച്ച്, വേദനക്ക് ശമനം കാണാനുള്ള ഐ പി എമ്മിന്റെ പരിശ്രമങ്ങളിൽ പങ്കാളിയായി, കരുണാർദ്രതയുടെയും സഹാനുഭൂതിയുടെയും വഴിയിൽ സ്ഥിരമായൊരു അടയാളം അവശേഷിപ്പിക്കാനുള്ള അവസരം.",
-        },
+      body: [
+        "പ്രയാസമനുഭവിക്കുന്നവരുടെ വേദന ലഘൂകരിക്കാനുള്ള IPM-ന്റെ ശ്രമങ്ങളുടെ ഭാഗമാവാനും , കരുണാർദ്രതെയുടെ പാതയിൽ സുസ്ഥിരമായ കാൽപാടുകൾ പതിപ്പിച്ചു മുന്നേറാനും TRACKS WE LEAVE അവസരമൊരുക്കുന്നു .",
+      ],
+    },
+    {
+      illustration: "cafe",
+      heading: "മരണത്തെക്കുറിച്ച് സംസാരിക്കാം, ജീവിതം കൂടുതൽ അർത്ഥപൂർണ്ണമാക്കാം!",
+      highlight: "സംസാരിക്കാം",
+      body: [
+        "ജീവിതത്തിന്റെ അനിവാര്യതയാണ് മരണം! Death Café യിൽ നമുക്ക് തുറന്ന മനസ്സോടെ മരണത്തെ കുറിച്ച് സംസാരിക്കാം. ജീവിതം കൂടുതൽ അർത്ഥപൂർണ്ണമാക്കുന്നതിനെ കുറിച്ച് ആലോചിക്കാം",
       ],
     },
   ],
   contact: {
-    heading: "ഐ പി എമ്മിന്റെ പ്രവർത്തനങ്ങളെ കുറിച്ച് കൂടുതൽ അറിയാനും, പങ്കെടുക്കാനും:",
+    heading: "കൂടുതൽ അറിയുന്നതിനും , IPM ന്റെ പ്രവർത്തനങ്ങളുടെ ഭാഗമാകുന്നതിനും ബന്ധപ്പെടൂ ...",
     items: [
       {
         label: "ഫോൺ",
@@ -168,57 +160,51 @@ const en: ArticleContent = {
   title: "Here is a message of love from IPM, just for you!",
   titleHighlight: "message of love",
   intro: [
-    "In any society, only 10–15% of people die suddenly and unexpectedly. Most of the rest will have to live through serious illnesses, and the difficulties they bring, in the final stage of life. In such situations, both the patient and the family need care and support.",
+    "Palliative care is an effort to relieve the suffering of people living with serious illnesses and to support them towards a peaceful and dignified death.",
+    "In any community, only 10–15% of people die suddenly and unexpectedly. Most people live with serious illnesses and the challenges that come with them, especially in the later stages of life.",
   ],
   question:
-    "Tomorrow, someone in our own home, at least one of our loved ones, will need palliative care. Do we know how to care for such a person?",
+    "At some point, someone close to us may need palliative care. Will we know how to care for them?",
   questionHighlight: "how to care",
   sections: [
     {
       illustration: "care",
-      heading: "Caregiving is a life skill, and IPM will train you in it.",
-      highlight: "a life skill",
+      heading: "Caring is a Life SKill!",
+      highlight: "Life SKill",
       body: [
-        "Caring for children and cooking are among the many skills a family needs to keep going. The ability to care for a bedridden patient is just like that. You can gain this ability through the caregiving trainings organized at IPM.",
-        "One thing to remember: Once you become a full-time caregiver, you may not have time left for training. So the earlier you can acquire knowledge about caregiving, the better!",
-        "After the training, there will also be an opportunity to join IPM's OP (outpatient), IP (inpatient) and Home Care activities as a volunteer.",
+        "Just as we learn to drive and cook, learning to care for someone who is seriously ill is an essential life skill.",
+        "IPM’s caregiver training gives you the knowledge and confidence to care for a loved one. Learn these skills before you become a full-time caregiver, and be ready to volunteer with IPM’s patient care services",
       ],
     },
     {
       illustration: "companion",
-      highlight: "stand with",
-      heading: "Let us also learn to stand with those who have lost loved ones",
+      heading: "Learn to stand alongside those who have lost a loved one!",
+      highlight: "stand alongside",
       body: [
-        "When death ends a person's life, it leaves a great void in the lives of their loved ones.",
-        "How can we talk to those who have lost loved ones? How can we understand their grief? How can we give them practical and emotional support?",
-        "IPM offers opportunities to learn all of this. Through Bereavement Companionship trainings and other activities, we can develop the ability to stand alongside people who carry the grief of loss.",
-      ],
-    },
-    {
-      illustration: "cafe",
-      highlight: "understand life",
-      heading: "Let's talk about death. Let's understand life better.",
-      notes: [
-        {
-          label: "Death Café",
-          text: "A forum to talk and discuss openly about death, coping with death, the meaning of life and similar topics.",
-        },
+        "When someone dies, their loved ones are left with a deep void in their lives.",
+        "Through the Bereavement Companionship Programme (BCP), you can learn how to offer them emotional and practical support during this difficult time.",
       ],
     },
     {
       illustration: "tracks",
+      heading: "Just ₹3 a day!",
       highlight: "₹3 a day",
-      heading: "Just ₹3 a day is enough to bring relief to someone's pain!!",
-      notes: [
-        {
-          label: "TRACKS WE LEAVE",
-          text: "An opportunity to set aside just three rupees a day, join IPM's efforts to bring relief from pain, and leave a lasting mark on the path of compassion and empathy.",
-        },
+      body: [
+        "A small daily contribution can help ease the suffering of people living with serious illnesses and strengthen IPM’s efforts to care for them. In doing so, you leave lasting tracks of kindness and compassion.",
+      ],
+    },
+    {
+      illustration: "cafe",
+      heading: "Let’s talk about death. Let’s make life more meaningful!",
+      highlight: "talk about death",
+      body: [
+        "Death is a natural and inevitable part of life, we often hesitate to talk about it openly.",
+        "At Death Café, we can break that silence, share our thoughts about death with open minds, and reflect on how we can make our lives more meaningful.",
       ],
     },
   ],
   contact: {
-    heading: "To know more about IPM's activities and to participate:",
+    heading: "To learn more or become part of IPM’s journey of care, get in touch with us.",
     items: [
       {
         label: "Phone",
@@ -237,7 +223,7 @@ const en: ArticleContent = {
   },
   footer: {
     closing: "Every one of us can learn to care. Come, be a part of it.",
-    cta: "Join / Contact IPM",
+    cta: "Contact",
     ctaHref: "mailto:palliativecare@gmail.com",
     copyright: "Institute of Palliative Medicine, Kozhikode",
   },
